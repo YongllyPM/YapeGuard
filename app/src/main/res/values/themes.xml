@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YapeGuard" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#7B2D8E</item>
+        <item name="android:colorPrimaryDark">#5A1F6A</item>
+        <item name="android:colorAccent">#9B5BA8</item>
+        <item name="android:statusBarColor">#7B2D8E</item>
+    </style>
+</resources>
